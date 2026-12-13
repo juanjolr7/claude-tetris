@@ -1,0 +1,19 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "PXM Explorer" [level=1] [ref=e6]
+      - paragraph [ref=e7]: Mapa ilustrado de la costa de Zicatela · Puerto Escondido, Oaxaca
+    - generic [ref=e8]:
+      - group "Modo de luz del mapa" [ref=e9]:
+        - button "Día" [pressed] [ref=e10] [cursor=pointer]
+        - button "Atardecer" [ref=e11] [cursor=pointer]
+        - button "Noche" [ref=e12] [cursor=pointer]
+      - group "Idioma" [ref=e13]:
+        - button "ES" [pressed] [ref=e14]
+        - button "EN" [disabled] [ref=e15]
+      - 'button "Información del mapa: aviso y compilación" [ref=e16] [cursor=pointer]': i
+      - button "Silenciar música" [pressed] [ref=e17] [cursor=pointer]
+  - main [ref=e22]:
+    - status [ref=e23]: Cargando el mundo ilustrado…
+  - contentinfo [ref=e24]:
+    - paragraph [ref=e25]: Arrastra para mover el mapa · rueda o pellizco para acercar · riel inferior o + / − para recorrer la costa · toca un nombre para abrir su ficha

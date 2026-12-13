@@ -1,0 +1,46 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - heading "PXM Explorer" [level=1] [ref=f1e6]
+      - paragraph [ref=f1e7]: Mapa ilustrado de la costa de Zicatela · Puerto Escondido, Oaxaca
+    - generic [ref=f1e8]:
+      - group "Modo de luz del mapa" [ref=f1e9]:
+        - button "Día" [pressed] [ref=f1e10] [cursor=pointer]
+        - button "Atardecer" [ref=f1e11] [cursor=pointer]
+        - button "Noche" [ref=f1e12] [cursor=pointer]
+      - group "Idioma" [ref=f1e13]:
+        - button "ES" [pressed] [ref=f1e14]
+        - button "EN" [disabled] [ref=f1e15]
+      - 'button "Información del mapa: aviso y compilación" [ref=f1e16] [cursor=pointer]': i
+      - button "Silenciar música" [pressed] [ref=f1e17] [cursor=pointer]
+  - main [ref=f1e22]:
+    - region "Mapa ilustrado de Zicatela con los destinos" [ref=f1e26]:
+      - generic [ref=f1e27]:
+        - button "Las Manos, Fotografía" [ref=f1e28] [cursor=pointer]
+        - generic [aria-hidden]: Las Manos
+      - generic [ref=f1e30]:
+        - button "Columpio de Zicatela, Fotografía" [ref=f1e31] [cursor=pointer]
+        - generic [aria-hidden]: Columpio de Zicatela
+      - generic [ref=f1e33]:
+        - button "Heladería, Comida" [ref=f1e34] [cursor=pointer]
+        - generic [aria-hidden]: Heladería
+      - generic [ref=f1e36]:
+        - button "Letras de Zicatela, Fotografía" [ref=f1e37] [cursor=pointer]
+        - generic [aria-hidden]: Letras de Zicatela
+      - generic [ref=f1e39]:
+        - button "Piedra de la Iguana, Bar" [ref=f1e40] [cursor=pointer]
+        - generic [aria-hidden]: Piedra de la Iguana
+      - generic [ref=f1e42]:
+        - button "Cactus Beach Club, Restaurante" [ref=f1e43] [cursor=pointer]
+        - generic [aria-hidden]: Cactus Beach Club
+      - region "Riel del corredor de Zicatela" [ref=f1e45]:
+        - generic [ref=f1e46]:
+          - strong [ref=f1e47]: Corredor de Zicatela
+          - generic [ref=f1e48]: distancia a lo largo de la costa
+        - slider "Posición a lo largo de la playa, del noroeste al sureste" [ref=f1e49] [cursor=pointer]
+        - generic [ref=f1e52]:
+          - generic [ref=f1e53]: NO · Puerto Escondido
+          - generic [ref=f1e54]: 1,79 km
+          - generic [ref=f1e55]: SE · Colotepec
+  - contentinfo [ref=f1e24]:
+    - paragraph [ref=f1e25]: Arrastra para mover el mapa · rueda o pellizco para acercar · riel inferior o + / − para recorrer la costa · toca un nombre para abrir su ficha
